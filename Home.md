@@ -22,4 +22,14 @@
 * ** Mejora diseño infografia
 * ** Avance Integración con react
 
+## Planificación semana  20 al 26 de julio 2020
+![](https://github.com/Practicum42-MP-20201/actividad6-JeanM1996/blob/master/Plan13-19.jpg)
+* ** Culminación de escritura de desarrollo fase 3
+* ** Mejora diseño infografia
+* ** Avance Integración con react
 
+## Planificación semana  27 al 31 de julio 2020
+![](https://github.com/Practicum42-MP-20201/actividad6-JeanM1996/blob/master/Plan13-19.jpg)
+* ** Culminación de escritura de desarrollo fase 3
+* ** Mejora diseño infografia
+* ** Avance Integración con react
